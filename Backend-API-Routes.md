@@ -40,7 +40,7 @@ Register a new user
 ## `POST` `/api/user/login`
 Log in a registered user
 
-### Request:
+### Request
 
 |Type|Name|Description|
 |---|---|---|
@@ -51,12 +51,12 @@ Log in a registered user
 ## (ADMIN) `POST` `/api/user/generate_key`
 Generate a one time use registration key, backend should expire the key after some time (1 week?)
 
-### Request:
+### Request
 
 |Request parameter|Description|
 |---|---|
 
-### Response:
+### Response
 
 |Response field|Description|
 |---|---|
@@ -67,7 +67,7 @@ Generate a one time use registration key, backend should expire the key after so
 Get overview of all restaurants and their ratings.
 Returns a list of restaurants and a list of tags.
 
-### Response:
+### Response
 
 ```json
 {
