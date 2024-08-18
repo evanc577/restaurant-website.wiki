@@ -19,6 +19,11 @@ The backend will verify the JWT for every request to a restricted endpoint.
 
 To log out, the frontend should delete the stored JWT and unset the `authorization` HTTP header.
 
+See Google's docs for more info:
+* https://developers.google.com/identity/gsi/web/guides/display-button
+* https://developers.google.com/identity/gsi/web/guides/verify-google-id-token
+* https://developers.google.com/identity/gsi/web/reference/html-reference#server-side
+
 ## `POST` `/api/user/register` 
 Register a new user
 
